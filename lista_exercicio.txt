@@ -1,0 +1,37 @@
+// Exercicio 1 - Decisão
+// Dado que tenho o valor de uma compra, o metodo de pagamento e o frete a ser pago.
+// Faça uma estrutura onde:
+
+// Se o valor da compra for maior que 200 e o metodo de pagamento for dinheiro, o frete seja gratis
+// Se o valor da compra for maior que 200 e o metodo de pagamento for cartão, o frete seja de 20 reais
+// Se o valor da compra for menor ou igual a 200 e o metodo de pagamento for dinheiro, o frete seja de 30 reais
+// Se o valor da compra for menor ou igual a 200 e o metodo de pagamento for cartão, o frete seja de 50 reais
+
+// Imprima na tela o valor da compra, metodo de pagamento e o valor do frete.
+
+// ==============================================
+
+// Exercicio 2 - Estrutura de repetição
+
+// Percorrer uma lista de nomes, contendo os nomes:
+// Eduardo, Maria, Fernando, Joao e Francisco
+// Numero da execução, começando em 1
+// Nome que está sendo executado
+// Separadores
+
+// Execução: 1
+// Nome: Eduardo
+// -------------------
+
+// Exercicio 3 - Estrutura de repetição e decisão
+
+// Percorrer uma lista de cidades, contendo as cidades:
+// Florianópolis, São Paulo, Recife, Salvador, Rio de Janeiro, Porto Alegre, Teresina
+// Quando encontrar a cidade Salvador, pare a execução, e diga em que posição está
+
+// =====================================================
+
+// Exercicio 4 - Funções
+// Criar uma função
+// Que soma 2 numeros e retorna esses numero somado
+// Deve ser enviado por parametros os 2 numeros da conta
